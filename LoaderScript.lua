@@ -12,6 +12,7 @@ local Games = {
     [10776692342] = { Name = "Snipe For Animals", File = "snipe-for-animals.lua" },
     [10761799890] = { Name = "Anime Zombie Arena", File = "anime-zombie-arena.lua" },
     [10774948213] = { Name = "Zombie Castle Defense", File = "zombie-castle-defense.lua" },
+    [7671049560] = { Name = "The Forge", File = "the-forge.lua" },
 }
 
 local ok, core = pcall(function()
