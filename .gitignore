@@ -1,0 +1,3 @@
+# Game scripts and the loader core are served by the key server, not from this repo.
+game/
+core/
